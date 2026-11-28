@@ -1,5 +1,5 @@
 # CS3 Pair Assessment: Fare System
-# Authors: (write your full names here)
+# Authors: (Ramon Ricardo Y. Atensor)
 # Section: 9 - Potassium
 
 from abc import ABC, abstractmethod
@@ -27,8 +27,39 @@ class Vehicle(ABC):
   @abstractmethod
   def describe(self):
     pass
-# ===== Jeepney class (Developer A) =====
 
-# ===== Tricycle class (Developer B) =====
+class Tricycle(Vehichle):
+  def __init__(self,plate_number,capacity,barangay):
+    super().__init__(plate_number,capacity)
+    self.__barangay=barangay
+
+  def get_plate_number(self):
+      return self.__plate_number
+
+  def set_capacity(self, plate_number):
+      self.__plate_number = plate_number
+
+  def get_capacity(self):
+      return self.__capacity
+
+  def set_capacity(self, capacity):
+      self.__capacity = capacity
+
+  def get_barangay(self):
+    return self.__barangay
+
+  def set_barangay(self,barangay):
+    if barangay!="":
+      self.__barangay=brangay
+
+  def compute_fare(self,distance_km):
+    if 0<=distance_km<=2:
+      return 20
+    elif distance_km>2:
+      return 20+round(5*distance_km-2)
+
+  def describe(self):
+    print(f"Tricycle: {self.get_plate_number()} | Barangay: {self.get_barangay()} | Seats: {self.get_capacity()}")
+# ===== Jeepney class (Developer A) =====
 
 # ===== Test code (Part 6 only) =====
