@@ -16,6 +16,12 @@ class Vehicle(ABC):
   def set_plate_number(self, plate_number):
     self.__plate_number = plate_number
 
+  def get_capacity(self):
+      return self.__capacity
+
+  def set_capacity(self, capacity):
+      self.__capacity = capacity
+
 # TODO (Part 2): write get_capacity() and set_capacity(capacity).
 # set_capacity only accepts a whole number greater than 0.
 # Otherwise, print "Invalid capacity." and keep the old value.
@@ -33,31 +39,21 @@ class Tricycle(Vehichle):
     super().__init__(plate_number,capacity)
     self.__barangay=barangay
 
-  def get_plate_number(self):
-      return self.__plate_number
-
-  def set_capacity(self, plate_number):
-      self.__plate_number = plate_number
-
-  def get_capacity(self):
-      return self.__capacity
-
-  def set_capacity(self, capacity):
-      self.__capacity = capacity
-
   def get_barangay(self):
     return self.__barangay
 
   def set_barangay(self,barangay):
     if barangay!="":
       self.__barangay=brangay
-
+# Computes for the fare of the ride, with a base fare of 20 pesos and an extra 5 pesos for every kilometer
   def compute_fare(self,distance_km):
-    if 0<=distance_km<=2:
+    if 0<distance_km<=2:
       return 20
     elif distance_km>2:
-      return 20+round(5*distance_km-2)
-
+      return round(20.00 + (distance_km - 2) * 5, 2)
+    else:
+      return "Invalid"
+# Displays the info of the tricycle's plate number, destination, and capacity
   def describe(self):
     print(f"Tricycle: {self.get_plate_number()} | Barangay: {self.get_barangay()} | Seats: {self.get_capacity()}")
 # ===== Jeepney class (Developer A) =====
