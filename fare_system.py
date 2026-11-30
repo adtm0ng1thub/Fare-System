@@ -34,7 +34,7 @@ class Vehicle(ABC):
   def describe(self):
     pass
 
-class Tricycle(Vehichle):
+class Tricycle(Vehicle):
   def __init__(self,plate_number,capacity,barangay):
     super().__init__(plate_number,capacity)
     self.__barangay=barangay
