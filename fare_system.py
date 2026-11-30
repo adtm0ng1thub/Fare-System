@@ -33,7 +33,7 @@ class Vehicle(ABC):
   @abstractmethod
   def describe(self):
     pass
-
+# ===== Tricycle class (Developer B) =====
 class Tricycle(Vehicle):
   def __init__(self,plate_number,capacity,barangay):
     super().__init__(plate_number,capacity)
