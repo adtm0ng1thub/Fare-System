@@ -1,6 +1,5 @@
 # CS3 Pair Assessment: Fare System
-# Authors: (Ramon Ricardo Y. Atensor)
-# Authors: (Andreas Don T. Morao)
+# Authors: (Ramon Ricardo Y. Atensor,Andreas Don T. Morao)
 # Section: 9 - Potassium
 
 from abc import ABC, abstractmethod
